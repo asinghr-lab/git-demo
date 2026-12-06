@@ -1,12 +1,1 @@
-this is my data to be saved in second commit
-save this change in feature branch
-saving this file in  ftr-300
-saving this file in  ftr-300-2
-fixed conflict
-
-making changes in ftr-400
-second change in ftr-400
-this is 3rd change in ftr-400
-
-this is my 1st change from ftr-500
-
+updated this file as part of ftr-600
