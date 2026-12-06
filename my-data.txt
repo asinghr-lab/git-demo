@@ -1,2 +1,3 @@
-updated this file as part of ftr-600, updating this in ftr-650
+updating this in ftr-650 -removed this in ftr-650
 adding this change in ftr-650
+updated in ftr-650
