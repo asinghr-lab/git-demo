@@ -1,15 +1,2 @@
-<<<<<<< HEAD
 updated this file, after ftr-700 was created, but before ftr-700 changes were merged here
 this is new copy of this file added/updated in ftr-700
-
-<<<<<<< HEAD
-=======
-this is new copy of this file added/updated in ftr-700
-
-this is second change in ftr-700
->>>>>>> 8403b27 (added 2nd change in ftr-700)
-=======
-this is second change in ftr-700
-
-this is 3rd change
->>>>>>> 5639400 (adding 3rd change)
